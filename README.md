@@ -16,9 +16,6 @@ Building thoughtful mobile products, reliable offline-first systems, and practic
 <a href="https://github.com/gyanranjan-dev">
   <img src="https://img.shields.io/badge/GitHub-gyanranjan--dev-181717?style=for-the-badge&logo=github" alt="GitHub profile"/>
 </a>
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-</a>
 
 </div>
 
